@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Signup - Decor District</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body, html {
+        height: 100%;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+          url("/background.jpeg") center/cover no-repeat;
+      }
+      header {
+        width: 100%;
+        padding: 20px 40px;
+        background-color: rgba(255, 255, 255, 0.95);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+      }
+      .logo img {
+        height: 48px;
+        margin-right: 12px;
+        border-radius: 8px;
+      }
+      .logo h1 {
+        font-size: 24px;
+        color: #2c3e50;
+        font-weight: 600;
+      }
+      .nav-buttons a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #2c3e50;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+      .nav-buttons a:hover {
+        color: #e67e22;
+        transform: scale(1.05);
+      }
+      .container {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 20px;
+      }
+      .box {
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        width: 100%;
+        max-width: 400px;
+      }
+      h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #2c3e50;
+      }
+      input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+      }
+      button {
+        width: 100%;
+        padding: 12px;
+        background-color: #e67e22;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 15px;
+        transition: background-color 0.3s;
+      }
+      button:hover {
+        background-color: #d35400;
+      }
+      footer {
+        background-color: #fff;
+        color: black;
+        padding: 20px 40px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="/logo.jpg" alt="Decor District Logo" />
+        <h1>Decor District</h1>
+      </div>
+      <div class="nav-buttons">
+        <a href="home.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="box">
+        <h2>Create Your Account</h2>
+        <form action="register.php" method="post" onsubmit="return validateForm()">
+          <input type="text" name="fullname" placeholder="Full Name" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <input type="password" name="repassword" placeholder="Confirm Password" required />
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </div>
+
+    <script>
+      function validateForm() {
+        const password = document.querySelector("input[name='password']").value.trim();
+        const repassword = document.querySelector("input[name='repassword']").value.trim();
+        
+        if (password !== repassword) {
+          alert("Passwords do not match!");
+          return false;
+        }
+        if (password.length < 6) {
+          alert("Password must be at least 6 characters long.");
+          return false;
+        }
+        return true;
+      }
+    </script>
+
+    <footer>
+      <p>&copy; 2025 Decor District. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product - Decor District</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fdfdfd;
+      color: #333;
+    }
+
+    header {
+      background-color: #f5f5f5;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #ccc;
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    header h1 {
+      margin: 0;
+      color: black;
+      flex-grow: 1;
+      text-align: center;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e67e22;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .product-image {
+      flex: 1 1 300px;
+      max-width: 400px;
+      padding: 20px;
+    }
+
+    .product-image img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .product-details {
+      flex: 1 1 300px;
+      max-width: 500px;
+      padding: 20px;
+    }
+
+    .product-details h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .price {
+      font-size: 22px;
+      color: #e67e22;
+      margin-bottom: 20px;
+    }
+
+    .description {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .quantity {
+      margin-bottom: 20px;
+    }
+
+    .quantity input {
+      width: 50px;
+      padding: 5px;
+      font-size: 16px;
+    }
+
+    .add-cart-btn {
+      background-color: #e67e22;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .add-cart-btn:hover {
+      background-color: #cf670c;
+    }
+
+    footer {
+      background-color: #f5f5f5;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 14px;
+      color: #555;
+      border-top: 1px solid #ccc;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="/logo.jpg" alt="Logo">
+    <h1>Decor District</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="category.html">Category</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="product-image">
+      <img src="/vase.jpeg" alt="Elegant Ceramic Vase">
+    </div>
+    <div class="product-details">
+      <h2>Elegant Ceramic Vase</h2>
+      <div class="price">₹1500</div>
+      <div class="description">
+        This beautifully crafted ceramic vase adds a touch of elegance to your living space. 
+        Ideal for flowers or as a standalone decor piece. Made from high-quality materials and designed to last.
+      </div>
+      <div class="quantity">
+        <label for="qty">Quantity:</label>
+        <input type="number" id="qty" name="qty" min="1" value="1">
+      </div>
+      <button class="add-cart-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Decor District. All rights reserved.
+  </footer>
+
+</body>
+</html>

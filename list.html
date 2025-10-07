@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products - Decor District</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    header {
+      background-color: #f5f5f5;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #ccc;
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    header h1 {
+      text-align: center;
+      flex-grow: 1;
+      margin: 0;
+      color: black;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e67e22;
+    }
+
+    main {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    table {
+      width: 100%;
+      margin-top: 30px;
+      border-collapse: collapse;
+    }
+
+    th {
+      padding: 20px;
+    }
+
+    th img {
+      height: 200px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    button.cart {
+      margin-top: 10px;
+      padding: 10px 18px;
+      font-size: 15px;
+      background-color: #e67e22;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button.cart:hover {
+      background-color: #cf670c;
+    }
+
+    footer {
+      background-color: #f5f5f5;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 14px;
+      color: #555;
+      border-top: 1px solid #ccc;
+    }
+
+    @media (max-width: 768px) {
+      table, tr, th {
+        display: block;
+        width: 100%;
+      }
+
+      th {
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="/logo.jpg" alt="Decor District Logo">
+    <h1>Decor District</h1>
+    <nav>
+      <a href="cart.html"><b>Cart</b></a>
+      <a href="category.html"><b>Category</b></a>
+      <a href="profile.html"><b>Profile</b></a>
+      <a href="contact.html"><b>Contact Us</b></a>
+      <a href="faq.html"><b>FAQ</b></a>
+
+    </nav>
+  </header>
+
+  <main>
+    <table>
+      <tr>
+        <th>
+          <img src="/vase.jpeg" alt="Decorative Vase"><br><br>
+          <strong>Vase</strong><br>
+          ₹1500<br>
+          <a href="/product.html"><button class="cart">Add to cart</button></a>
+        </th>
+        <th>
+          <img src="/clock.jpeg" alt="Wall Clock"><br><br>
+          <strong>Clock</strong><br>
+          ₹2000<br>
+          <a href="/product.html"><button class="cart">Add to cart</button></a>
+        </th>
+        <th>
+          <img src="/showpiece.jpg" alt="Elegant Showpiece"><br><br>
+          <strong>Showpiece</strong><br>
+          ₹2500<br>
+          <a href="/product.html"><button class="cart">Add to cart</button></a>
+        </th>
+      </tr>
+    </table>
+  </main>
+
+  <footer>
+    &copy; 2025 Decor District. All rights reserved.
+  </footer>
+</body>
+</html>

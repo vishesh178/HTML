@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add</title>
+</head>
+<body>
+    <fieldset>
+    <label>Enter value 1:</label>
+    <input type="number" id="val1">
+    <br>
+    <label>Enter value 2:</label>
+    <input type="number" id="val2">
+    <br>
+    <button onclick="add()">Add</button>
+    <p></p>
+    <br>
+    <br>
+    </fieldset>
+    <label>Enter value 1:</label>
+    <input type="number" id="val3">
+    <br>
+    <label>Enter value 2:</label>
+    <input type="number" id="val4">
+    <br>
+    <button onclick="comp()">Compare</button>
+    <p id="demo"></p>
+    <script>
+        const back = document.querySelector("fieldset");
+        bach.style.width = "20%";
+         
+        function add(){
+           const num1=Number(document.getElementById("val1").value);
+            const num2=Number(document.getElementById("val2").value);
+            const add = num1+num2;
+            document.querySelector("p").innerHTML="Addition : "+add;
+            back.style.color="Red";
+
+        }
+        function comp(){
+            const num1=(document.getElementById("val3").value);
+            const num2=(document.getElementById("val4").value);
+            if(num1>num2){
+                document.getElementById("demo").innerHTML=num1 + " larger number";
+            }
+            else{
+                document.getElementById("demo").innerHTML=num2 + " larger number";
+            }
+
+        }
+    </script>
+</body>
+</html>
